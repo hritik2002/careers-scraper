@@ -85,7 +85,7 @@ Find less-competitive India engineering roles directly on ATS boards (Ashby, Gre
 # Print ready-to-paste Google queries (no API key needed)
 npm run discover-jobs -- --print-queries
 
-# Automated search — add SERPER_API_KEY to .env (https://serper.dev)
+# Automated search — add SERPER_API_KEY or KEENABLE_API_KEY to .env
 npm run discover-jobs
 
 # Search specific sites and add new boards to careers.json
