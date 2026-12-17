@@ -1652,7 +1652,55 @@
       "jobs": 13,
       "source": "Salient",
       "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/Hippocratic%20AI",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 53,
+      "source": "a16z: Hippocratic AI",
+      "checkedAt": "2026-12-17T10:18:17.172Z"
+    },
+    {
+      "url": "https://jobs.lever.co/tryjeeves",
+      "status": "verified",
+      "platform": "lever",
+      "jobs": 89,
+      "source": "a16z: Jeeves",
+      "checkedAt": "2026-12-17T10:18:17.176Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/mistral.ai",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 296,
+      "source": "a16z: Mistral",
+      "checkedAt": "2026-12-17T10:18:17.176Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/sardine",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 34,
+      "source": "a16z: Sardine",
+      "checkedAt": "2026-12-17T10:18:17.176Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/shield",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 500,
+      "source": "a16z: Shield AI",
+      "checkedAt": "2026-12-17T10:18:17.176Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/fal-ai",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 56,
+      "source": "a16z: fal",
+      "checkedAt": "2026-12-17T10:18:17.176Z"
     }
   ],
-  "updatedAt": "2026-12-17T08:58:06.014Z"
+  "updatedAt": "2026-12-17T10:18:17.176Z"
 }
