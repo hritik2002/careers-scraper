@@ -376,7 +376,8 @@ async function probeDover(slug) {
     if (!html.match(/job|opening|position|career/i)) return null;
     if (html.includes("404") && html.includes("not found")) return null;
     const count = (html.match(/job-card|JobPost|opening/gi) || []).length;
-    return { platform: "dover", url, jobCount: count || 1 };
+    if (!count) return null;
+    return { platform: "dover", url, jobCount: count };
   } catch {
     return null;
   }

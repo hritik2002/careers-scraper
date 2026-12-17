@@ -4,7 +4,7 @@ Context for AI agents working in this repo. Read this first instead of exploring
 
 ## What this is
 
-Node ESM CLI (`npm start`) that: scrapes ~280 ATS career pages listed in `careers.json` + nine public job/community sources → optionally discovers more via Google `site:` dorks → scores each job against `resume.md` with OpenAI → emails matches above `minFitScore`. Runs daily via `.github/workflows/daily.yml` (GitHub Actions, fresh checkout each run — no persistent disk).
+Node ESM CLI (`npm start`) that: scrapes ~350 ATS career pages listed in `careers.json` + nine public job/community sources → optionally discovers more via Google `site:` dorks → scores each job against `resume.md` with OpenAI → emails matches above `minFitScore`. Runs daily via `.github/workflows/daily.yml` (GitHub Actions, fresh checkout each run — no persistent disk).
 
 ## Pipeline (`src/index.js`, single entry point)
 

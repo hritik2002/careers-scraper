@@ -1140,7 +1140,519 @@
       "jobs": 25,
       "source": "Armadin",
       "checkedAt": "2026-11-15T08:36:09.111Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/kalshi",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 43,
+      "source": "Kalshi",
+      "checkedAt": "2026-12-17T08:49:34.978Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/replit",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 34,
+      "source": "Replit",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/gusto",
+      "status": "verified",
+      "platform": "greenhouse",
+      "jobs": 89,
+      "source": "Gusto",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/benchling",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 57,
+      "source": "Benchling",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/faire",
+      "status": "verified",
+      "platform": "greenhouse",
+      "jobs": 70,
+      "source": "Faire",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/exa",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 2,
+      "source": "Exa",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/vanta",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 41,
+      "source": "Vanta",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/afterquery",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 40,
+      "source": "AfterQuery",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/checkr",
+      "status": "verified",
+      "platform": "greenhouse",
+      "jobs": 34,
+      "source": "Checkr",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/astranis",
+      "status": "verified",
+      "platform": "greenhouse",
+      "jobs": 160,
+      "source": "Astranis",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/anglehealth",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 2,
+      "source": "Angle Health",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/zip",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 2,
+      "source": "Zip",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/onebrief",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 48,
+      "source": "Onebrief",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/hubblenetwork",
+      "status": "verified",
+      "platform": "greenhouse",
+      "jobs": 19,
+      "source": "Hubble Network",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/valkai",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 17,
+      "source": "Valkai",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/eightsleep",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 31,
+      "source": "Eight Sleep",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/maymobility",
+      "status": "verified",
+      "platform": "greenhouse",
+      "jobs": 35,
+      "source": "May Mobility",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/posthog",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 10,
+      "source": "PostHog",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/deepgram",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 38,
+      "source": "Deepgram",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/alpaca",
+      "status": "verified",
+      "platform": "greenhouse",
+      "jobs": 75,
+      "source": "Alpaca",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/substack",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 19,
+      "source": "Substack",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/reducto",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 40,
+      "source": "Reducto",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/onechronos",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 1,
+      "source": "OneChronos",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/radar",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 16,
+      "source": "RADAR",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/speak",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 27,
+      "source": "Speak",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/juicebox",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 41,
+      "source": "Juicebox",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/candidhealth",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 28,
+      "source": "Candid Health",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/outset",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 33,
+      "source": "Outset",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/taktile",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 46,
+      "source": "Taktile",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/rescale",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 22,
+      "source": "Rescale",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/numeral",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 16,
+      "source": "Numeral",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/tennr",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 28,
+      "source": "Tennr",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/assemblyai",
+      "status": "verified",
+      "platform": "greenhouse",
+      "jobs": 19,
+      "source": "AssemblyAI",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/atob",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 9,
+      "source": "AtoB",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/encord",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 34,
+      "source": "Encord",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/brettonai",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 5,
+      "source": "Bretton AI",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/permitflow",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 27,
+      "source": "PermitFlow",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/ollama",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 7,
+      "source": "Ollama",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/aspora",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 8,
+      "source": "Aspora",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/revenuecat",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 9,
+      "source": "RevenueCat",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/intelligence",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 5,
+      "source": "Intelligence",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/novig",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 11,
+      "source": "Novig",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/curri",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 33,
+      "source": "Curri",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/stepful",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 40,
+      "source": "Stepful",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/mintlify",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 6,
+      "source": "Mintlify",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/atlas",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 9,
+      "source": "Atlas",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/campfire",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 42,
+      "source": "Campfire",
+      "checkedAt": "2026-12-17T08:49:34.980Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/solveintelligence",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 20,
+      "source": "Solve Intelligence",
+      "checkedAt": "2026-12-17T08:49:34.981Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/pylon",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 28,
+      "source": "Pylon",
+      "checkedAt": "2026-12-17T08:49:34.981Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/atumworks",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 3,
+      "source": "Atum Works",
+      "checkedAt": "2026-12-17T08:49:34.981Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/helion",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 59,
+      "source": "Helion Energy",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://www.corgi.insure/careers",
+      "status": "verified",
+      "platform": "generic",
+      "jobs": 2,
+      "source": "Corgi",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/podium81",
+      "status": "verified",
+      "platform": "greenhouse",
+      "jobs": 2,
+      "source": "Podium",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://www.trmlabs.com/careers",
+      "status": "verified",
+      "platform": "generic",
+      "jobs": 2,
+      "source": "TRM Labs",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/usenourish",
+      "status": "verified",
+      "platform": "greenhouse",
+      "jobs": 2,
+      "source": "Nourish",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/slash-financial",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 2,
+      "source": "Slash",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://tractian.com/en/careers",
+      "status": "verified",
+      "platform": "generic",
+      "jobs": 2,
+      "source": "Tractian",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/biorender-inc",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 2,
+      "source": "BioRender",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://jobs.lever.co/canarytechnologies",
+      "status": "verified",
+      "platform": "lever",
+      "jobs": 8,
+      "source": "Canary Technologies",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/astro-mechanica",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 2,
+      "source": "Astro Mechanica",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/bland",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 14,
+      "source": "Bland AI",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/sygaldry-technologies",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 2,
+      "source": "Sygaldry Technologies",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/diode",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 5,
+      "source": "Diode Computers",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/salient",
+      "status": "verified",
+      "platform": "ashby",
+      "jobs": 13,
+      "source": "Salient",
+      "checkedAt": "2026-12-17T08:58:06.014Z"
     }
   ],
-  "updatedAt": "2026-11-15T08:36:09.111Z"
+  "updatedAt": "2026-12-17T08:58:06.014Z"
 }
