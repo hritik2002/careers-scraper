@@ -14,10 +14,145 @@ This is how the email looks like every morning from this repo:
 <img width="1104" height="625" alt="Screenshot 2026-06-15 at 2 45 36 AM" src="https://github.com/user-attachments/assets/2fc3ee34-f768-459d-ab7f-95b9e18e545a" />
 
 
-Scrape job listings from career pages, score how well they match your resume with AI, and email you the best fits.
+Scrape job listings from top startup career pages, score how well they match your resume with AI, and email you the best fits.
 
 **Career page list:** [`careers.json`](careers.json) contains the curated ATS URLs. See [`CAREERS.md`](CAREERS.md) for a browsable table. Nine additional public sources are enabled automatically.
 
+## YC Top 100 Companies (2026)
+
+This repo watches the job boards of **76 of the [YC Top 100 Companies of 2026](https://www.ycombinator.com/topcompanies)** every day, alongside ~280 other startups in [`careers.json`](careers.json). Rank is the company's position on the YC list.
+
+| Industry | Companies |
+| --- | ---: |
+| [AI Labs & Models](#ai-labs--models) | 7 |
+| [Developer Tools & Infrastructure](#developer-tools--infrastructure) | 16 |
+| [Fintech & Insurance](#fintech--insurance) | 16 |
+| [Business Software & Vertical AI](#business-software--vertical-ai) | 14 |
+| [Healthcare & Bio](#healthcare--bio) | 8 |
+| [Hard Tech, Space & Energy](#hard-tech-space--energy) | 9 |
+| [Commerce, Logistics & Consumer](#commerce-logistics--consumer) | 6 |
+
+### AI Labs & Models
+
+| Rank | Company | What they do | Jobs |
+| :---: | --- | --- | --- |
+| 1 | **OpenAI** | Frontier AI research and ChatGPT | [Ashby](https://jobs.ashbyhq.com/openai) |
+| 19 | **Exa** | Search engine and retrieval API built for AI | [Ashby](https://jobs.ashbyhq.com/exa) |
+| 21 | **AfterQuery** | Training data for frontier AI labs | [Ashby](https://jobs.ashbyhq.com/afterquery) |
+| 35 | **Valkai** | AI systems for demanding enterprise environments | [Ashby](https://jobs.ashbyhq.com/valkai) |
+| 70 | **Encord** | Data layer for physical and enterprise AI | [Ashby](https://jobs.ashbyhq.com/encord) |
+| 75 | **Ollama** | Run open-source LLMs locally | [Ashby](https://jobs.ashbyhq.com/ollama) |
+| 79 | **Intelligence** | Consumer superintelligence product | [Ashby](https://jobs.ashbyhq.com/intelligence) |
+
+### Developer Tools & Infrastructure
+
+| Rank | Company | What they do | Jobs |
+| :---: | --- | --- | --- |
+| 8 | **Supabase** | Open-source Postgres backend platform | [Ashby](https://jobs.ashbyhq.com/supabase) |
+| 10 | **Replit** | AI-powered cloud IDE and app builder | [Ashby](https://jobs.ashbyhq.com/replit) |
+| 41 | **PostHog** | Open-source product analytics suite | [Ashby](https://jobs.ashbyhq.com/posthog) |
+| 45 | **Deepgram** | Speech-to-text and voice AI APIs | [Ashby](https://jobs.ashbyhq.com/deepgram) |
+| 49 | **Reducto** | Document parsing for LLM pipelines | [Ashby](https://jobs.ashbyhq.com/reducto) |
+| 51 | **Radar** | Geolocation SDKs and maps APIs | [Ashby](https://jobs.ashbyhq.com/radar) |
+| 53 | **Blacksmith** | Faster GitHub Actions runners | [Ashby](https://jobs.ashbyhq.com/blacksmith) |
+| 55 | **Firecrawl** | Turns websites into LLM-ready data | [Ashby](https://jobs.ashbyhq.com/firecrawl) |
+| 61 | **Rescale** | Cloud HPC for engineering simulation | [Ashby](https://jobs.ashbyhq.com/rescale) |
+| 65 | **AssemblyAI** | Speech AI models via API | [Greenhouse](https://job-boards.greenhouse.io/assemblyai) |
+| 66 | **Infisical** | Open-source secrets management | [Ashby](https://jobs.ashbyhq.com/infisical) |
+| 72 | **Greptile** | AI code review that understands your codebase | [Ashby](https://jobs.ashbyhq.com/greptile) |
+| 78 | **RevenueCat** | In-app subscription infrastructure | [Ashby](https://jobs.ashbyhq.com/revenuecat) |
+| 85 | **Vapi** | Platform for building voice AI agents | [Ashby](https://jobs.ashbyhq.com/vapi) |
+| 86 | **Bland AI** | AI phone agents for enterprises | [Ashby](https://jobs.ashbyhq.com/bland) |
+| 89 | **Mintlify** | AI-native developer documentation | [Ashby](https://jobs.ashbyhq.com/mintlify) |
+
+### Fintech & Insurance
+
+| Rank | Company | What they do | Jobs |
+| :---: | --- | --- | --- |
+| 2 | **Stripe** | Payments infrastructure for the internet | [Greenhouse](https://job-boards.greenhouse.io/stripe) |
+| 3 | **Kalshi** | Regulated prediction markets exchange | [Ashby](https://jobs.ashbyhq.com/kalshi) |
+| 17 | **Corgi** | AI-native insurance for startups | [Careers site](https://www.corgi.insure/careers) |
+| 40 | **Slash** | Business banking and corporate cards | [Ashby](https://jobs.ashbyhq.com/slash-financial) |
+| 47 | **Alpaca** | Brokerage and trading APIs | [Greenhouse](https://job-boards.greenhouse.io/alpaca) |
+| 50 | **OneChronos** | Smart-market trading venue | [Ashby](https://jobs.ashbyhq.com/onechronos) |
+| 60 | **Taktile** | Decision engine for credit and risk | [Ashby](https://jobs.ashbyhq.com/taktile) |
+| 62 | **Numeral** | AI-powered sales tax compliance | [Ashby](https://jobs.ashbyhq.com/numeral) |
+| 67 | **AtoB** | Payments and fuel cards for fleets | [Ashby](https://jobs.ashbyhq.com/atob) |
+| 71 | **Bretton AI** | AI for financial crime compliance | [Ashby](https://jobs.ashbyhq.com/brettonai) |
+| 76 | **Aspora** | Cross-border banking for diaspora | [Ashby](https://jobs.ashbyhq.com/aspora) |
+| 80 | **Novig** | Peer-to-peer sports prediction exchange | [Ashby](https://jobs.ashbyhq.com/novig) |
+| 90 | **Atlas** | Concierge credit card for dining and travel | [Ashby](https://jobs.ashbyhq.com/atlas) |
+| 94 | **Campfire** | AI-native accounting and ERP | [Ashby](https://jobs.ashbyhq.com/campfire) |
+| 97 | **Pylon** | Mortgage infrastructure | [Ashby](https://jobs.ashbyhq.com/pylon) |
+| 99 | **Salient** | AI agents for lending and loan servicing | [Ashby](https://jobs.ashbyhq.com/salient) |
+
+### Business Software & Vertical AI
+
+| Rank | Company | What they do | Jobs |
+| :---: | --- | --- | --- |
+| 11 | **Gusto** | Payroll, benefits, and HR for small businesses | [Greenhouse](https://job-boards.greenhouse.io/gusto) |
+| 12 | **Legora** | Collaborative AI for law firms | [Ashby](https://jobs.ashbyhq.com/legora) |
+| 20 | **Vanta** | Automated security compliance (SOC 2, ISO) | [Ashby](https://jobs.ashbyhq.com/vanta) |
+| 22 | **Checkr** | AI-powered background checks | [Greenhouse](https://job-boards.greenhouse.io/checkr) |
+| 26 | **Podium** | AI employees for local businesses | [Greenhouse](https://job-boards.greenhouse.io/podium81) |
+| 28 | **Zip** | AI platform for enterprise procurement | [Ashby](https://jobs.ashbyhq.com/zip) |
+| 30 | **Onebrief** | Collaborative planning software for the military | [Ashby](https://jobs.ashbyhq.com/onebrief) |
+| 31 | **TRM Labs** | Blockchain intelligence and crypto compliance | [Careers site](https://www.trmlabs.com/careers) |
+| 54 | **Avoca** | AI agents for home service companies | [Ashby](https://jobs.ashbyhq.com/avoca) |
+| 57 | **Juicebox** | AI-powered talent search for recruiters | [Ashby](https://jobs.ashbyhq.com/juicebox) |
+| 59 | **Outset** | AI-moderated user research interviews | [Ashby](https://jobs.ashbyhq.com/outset) |
+| 68 | **Canary Technologies** | Guest management platform for hotels | [Lever](https://jobs.lever.co/canarytechnologies) |
+| 73 | **PermitFlow** | Construction permitting automation | [Ashby](https://jobs.ashbyhq.com/permitflow) |
+| 96 | **Solve Intelligence** | AI for patent drafting and prosecution | [Ashby](https://jobs.ashbyhq.com/solveintelligence) |
+
+### Healthcare & Bio
+
+| Rank | Company | What they do | Jobs |
+| :---: | --- | --- | --- |
+| 15 | **Benchling** | R&D cloud for biotech | [Ashby](https://jobs.ashbyhq.com/benchling) |
+| 25 | **Angle Health** | AI-native health insurance | [Ashby](https://jobs.ashbyhq.com/anglehealth) |
+| 32 | **Nourish** | Dietitian care covered by insurance | [Greenhouse](https://job-boards.greenhouse.io/usenourish) |
+| 56 | **BioRender** | Scientific illustration and figures | [Ashby](https://jobs.ashbyhq.com/biorender-inc) |
+| 58 | **Candid Health** | Medical billing automation | [Ashby](https://jobs.ashbyhq.com/candidhealth) |
+| 63 | **Tennr** | Patient referral intake for healthcare | [Ashby](https://jobs.ashbyhq.com/tennr) |
+| 64 | **Latent** | Pharmacy intelligence and prior authorization | [Ashby](https://jobs.ashbyhq.com/latent) |
+| 83 | **Stepful** | Online training for healthcare careers | [Ashby](https://jobs.ashbyhq.com/stepful) |
+
+### Hard Tech, Space & Energy
+
+| Rank | Company | What they do | Jobs |
+| :---: | --- | --- | --- |
+| 7 | **Helion Energy** | Commercial fusion power | [Ashby](https://jobs.ashbyhq.com/helion) |
+| 23 | **Astranis** | Dedicated small geostationary satellites | [Greenhouse](https://job-boards.greenhouse.io/astranis) |
+| 33 | **Hubble Network** | Bluetooth connectivity from space | [Greenhouse](https://job-boards.greenhouse.io/hubblenetwork) |
+| 39 | **May Mobility** | Autonomous vehicle transit | [Greenhouse](https://job-boards.greenhouse.io/maymobility) |
+| 42 | **Tractian** | AI for industrial machine maintenance | [Careers site](https://tractian.com/en/careers) |
+| 74 | **Astro Mechanica** | Next-generation jet propulsion | [Ashby](https://jobs.ashbyhq.com/astro-mechanica) |
+| 91 | **Sygaldry Technologies** | Quantum computing hardware | [Ashby](https://jobs.ashbyhq.com/sygaldry-technologies) |
+| 93 | **Diode Computers** | AI-designed circuit boards | [Ashby](https://jobs.ashbyhq.com/diode) |
+| 100 | **Atum Works** | Advanced materials engineering | [Ashby](https://jobs.ashbyhq.com/atumworks) |
+
+### Commerce, Logistics & Consumer
+
+| Rank | Company | What they do | Jobs |
+| :---: | --- | --- | --- |
+| 14 | **Flexport** | Global freight and supply chain platform | [Greenhouse](https://job-boards.greenhouse.io/flexport) |
+| 16 | **Faire** | Wholesale marketplace for independent retail | [Greenhouse](https://job-boards.greenhouse.io/faire) |
+| 36 | **Eight Sleep** | Smart sleep technology | [Ashby](https://jobs.ashbyhq.com/eightsleep) |
+| 48 | **Substack** | Subscription publishing platform | [Ashby](https://jobs.ashbyhq.com/substack) |
+| 52 | **Speak** | AI language tutor | [Ashby](https://jobs.ashbyhq.com/speak) |
+| 82 | **Curri** | On-demand delivery for construction supplies | [Ashby](https://jobs.ashbyhq.com/curri) |
+
+<details>
+<summary>Not tracked yet (24)</summary>
+
+No scrapeable job board was found for these, or the only matching board belonged to a different company with the same name:
+
+Whatnot · Rippling · Deel · Stoke Space · Flock Safety · Zepto · Hightouch · Starcloud · Solugen · Boom · Emergent · Model ML · ARQ · Kapital Bank · HappyRobot · CoLab · David AI · Nabla Bio · Remora · Heart Aerospace · Breadfast · Singularity · OpenCode · Giga
+
+Know their careers link? Add it to [`careers.json`](careers.json) and run `npm run validate-careers`.
+
+</details>
 ## How it works
 
 1. **Scrape** — Reads URLs from `careers.json` and pulls jobs from Greenhouse, Lever, Ashby, Rippling, Kula, and other ATS boards
