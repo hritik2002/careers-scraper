@@ -50,7 +50,7 @@ async function main() {
       console.log();
     }
     if (!hasSearchProvider()) {
-      console.log("Tip: add SERPER_API_KEY to .env for automated search (https://serper.dev)\n");
+      console.log("Tip: add SERPER_API_KEY or KEENABLE_API_KEY to .env for automated search\n");
       return;
     }
     if (flag("--print-queries")) return;

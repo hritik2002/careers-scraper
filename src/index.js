@@ -74,7 +74,7 @@ async function main() {
     discoveredJobs = jobs;
     console.log(`\n  → ${discoveredJobs.length} job(s) from ATS discovery\n`);
   } else if (!skipDiscover && !sourcesOnly && !hasSearchProvider()) {
-    console.log("Skipped ATS discovery — add SERPER_API_KEY to .env (https://serper.dev)\n");
+    console.log("Skipped ATS discovery — add SERPER_API_KEY or KEENABLE_API_KEY to .env\n");
   }
 
   const allJobs = uniqueBy(
